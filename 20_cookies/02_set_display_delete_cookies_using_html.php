@@ -27,19 +27,27 @@ if(isset($_POST["button"])){
         setcookie("user", $val);
         echo "cookie is set";
     }
-}
 
-if(isset($_POST["button"])){
     if($_POST["button"]=='display'){
        echo $_COOKIE["user"];
     }
-}
 
-
-if(isset($_POST["button"])){
-    if($_POST["button"]=='delete'){
+     if($_POST["button"]=='delete'){
         setcookie('user', null);
     }
 }
+
+// if(isset($_POST["button"])){
+    // if($_POST["button"]=='display'){
+    //    echo $_COOKIE["user"];
+    // }
+// }
+
+
+// if(isset($_POST["button"])){
+    // if($_POST["button"]=='delete'){
+    //     setcookie('user', null);
+    // }
+// }
 
 ?>
